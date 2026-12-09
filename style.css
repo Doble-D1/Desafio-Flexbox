@@ -1,0 +1,80 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    background-color: #18191B;
+    color: white;
+
+    /* flexbox: el body centra a su hijo (la sección) horizontalmente */
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+/* 
+CONTRIBUCIONES RECIENTES
+*/
+
+.contributions{
+    width: 768px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contributions h2{
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* contenedor de las filas: una debajo de otra (column) */
+.contributions-container{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #4e4f52;
+    border-radius: 8px;
+}
+
+/* cada fila: arriba el header, abajo el titulo */
+.contribution{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border-bottom: 1px solid #4e4f52;
+}
+
+/* la ultima fila no lleva linea abajo, ya la tiene el contenedor */
+.contribution:last-child{
+    border-bottom: none;
+}
+
+/* repo a la izquierda y fecha a la derecha */
+.contribution-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.contribution-repo{
+    font-weight: 500;
+}
+
+.contribution-date{
+    color: #cdcdcd;
+}
+
+.contribution p{
+    font-size: 16px;
+}
+
+.bi-box-arrow-up-right{
+    font-size: 12px;
+}
